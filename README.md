@@ -18,59 +18,14 @@ Click a card to open the code.
   <a href="https://github.com/OrhanEfendi/Convolutional-Neural-Network"><img src="./assets/card-cnn.svg" width="400" alt="Convolutional Neural Network: 100 sports, from-scratch CNNs vs transfer learning, with TensorFlow, Keras and TF Hub"></a>
 </p>
 
-## Test yourself
+## My stack
 
-Three quick machine learning questions. Think first, then click for the answer.
+<p align="center">
+  <img src="./assets/stack.svg" width="100%" alt="Languages: Python, R, C. Data and visualization: NumPy, Pandas, SciPy, Matplotlib, Seaborn, Plotly. Machine learning: scikit-learn, TensorFlow, Keras, imbalanced-learn, Optuna.">
+</p>
 
-<details>
-<summary><b>1. A model scores 99% accuracy, but 99% of the data belongs to one class. Is it a good model?</b></summary>
-<br>
+## My route
 
-You can't tell yet. Always predicting the majority class also scores 99%. Check balanced accuracy, F1 or the Matthews correlation coefficient instead.
-
-</details>
-
-<details>
-<summary><b>2. During gradient descent, the loss jumps up and down and never settles. What do you check first?</b></summary>
-<br>
-
-The learning rate. If it is too high, each step overshoots the minimum. Lower it and watch the loss curve again.
-
-</details>
-
-<details>
-<summary><b>3. You remove stop words before sentiment analysis, and the results get worse. Why?</b></summary>
-<br>
-
-Many stop-word lists include "not". Remove it and "not good" becomes "good", so a negative review looks positive.
-
-</details>
-
-## More about me
-
-<details>
-<summary><b>Tools</b></summary>
-<br>
-
-| Area | Tools |
-|---|---|
-| Languages | Python, R, C |
-| Machine learning | scikit-learn, TensorFlow, Keras, imbalanced-learn, Optuna |
-| Data and visualization | NumPy, Pandas, SciPy, Matplotlib, Seaborn, Plotly |
-
-</details>
-
-<details>
-<summary><b>Education and experience</b></summary>
-<br>
-
-| | |
-|---|---|
-| Now | CAMO Engineer, Azerbaijan Airlines |
-| Now | AI Lecturer, Khazar University |
-| Before | Avionics Test Engineer, TCI Aircraft Interiors |
-| Before | Wiring/Harness Test Engineer, Baykar |
-| M.Eng. | Eskisehir Osmangazi University |
-| B.Eng. | Azerbaijan State Oil and Industry University |
-
-</details>
+<p align="center">
+  <img src="./assets/route.svg" width="100%" alt="B.Eng., Azerbaijan State Oil and Industry University. M.Eng., Eskisehir Osmangazi University. Wiring/Harness Test Engineer, Baykar. Avionics Test Engineer, TCI Aircraft Interiors. Now: CAMO Engineer, Azerbaijan Airlines, and AI Lecturer, Khazar University.">
+</p>
