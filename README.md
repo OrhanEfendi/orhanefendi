@@ -3,7 +3,7 @@
 </p>
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/orkhan-afandi-msc-4b362918a/"><img src="./assets/btn-linkedin.svg" height="36" alt="LinkedIn"></a>
+  <a href="https://www.linkedin.com/in/orkhan-afandi-4b362918a/"><img src="./assets/btn-linkedin.svg" height="36" alt="LinkedIn"></a>
   <a href="mailto:efendi.orkhan.f@gmail.com"><img src="./assets/btn-email.svg" height="36" alt="Email"></a>
 </p>
 
