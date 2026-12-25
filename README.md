@@ -1,62 +1,30 @@
+# Hi, I'm Orkhan Afandi 👋
 
+**AI Lecturer · CAMO Engineer · Electrical-Electronics Engineer**
 
+I teach Machine Learning and Natural Language Processing at Khazar University, and work as a CAMO Engineer at Azerbaijan Airlines on the Boeing 767, 777 and 787 fleet.
 
-<p align="center">
- <img src="https://raw.githubusercontent.com/muhsinayaz/muhsinayaz/main/tal.gif" width="250px">
-</p>
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge)](https://www.linkedin.com/in/orkhan-afandi-msc-4b362918a/)
+[![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:efendi.orkhan.f@gmail.com)
 
-<!--
-<p align="center">
- <img src="https://media.giphy.com/media/coxQHKASG60HrHtvkt/giphy.gif" width="250px">
-</p>
--->
-<p align="center">
-<a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.herokuapp.com?font=Inconsolata&pause=1000&color=82F73B&center=true&vCenter=true&width=435&lines=Hello+I'm+Orhan+Efendi;Welcome+to+my+Github+profile" alt="Typing SVG" /></a>
-</p>
+## About me
 
+- 🎓 M.Eng., Eskisehir Osmangazi University · B.Eng., Azerbaijan State Oil and Industry University
+- ✈️ Previously avionics test engineer at TCI Aircraft Interiors and wiring/harness test engineer at Baykar
+- 🤖 Interested in machine learning, deep learning and NLP
+- 🌍 Based in Azerbaijan
 
+## Selected projects
 
+| Project | What it does | Built with |
+|---|---|---|
+| [ML Classification Pipeline](https://github.com/OrhanEfendi/ml_classification_pipeline) | End-to-end binary classification on the Titanic dataset: encoding, imputation, feature selection, class-imbalance handling and hyperparameter search | scikit-learn, imbalanced-learn, Optuna |
+| [Convolutional Neural Network](https://github.com/OrhanEfendi/Convolutional-Neural-Network) | Classifies images into 100 sports, comparing CNNs built from scratch with transfer learning (ResNet50V2, EfficientNetB0, BiT) | TensorFlow, Keras, TensorFlow Hub |
 
+## Tools
 
-<h2 align="left"> 
-Hi there
-<a href="https://github.com/OrhanEfendi/"><img src="https://media.giphy.com/media/hvRJCLFzcasrR4ia7z/giphy.gif" width="5%"></a>
-</h2>
+**Languages:** Python · R · C
 
-- 🌱 I’m currently learning <strong> Artificial Intelligence and FrontEnd.</strong>
-- 💬 Ask me about anything.
-- 📫 How to reach me: efendi.orkhan.f@gmail.com
-- 🌍 I'm based in <strong> Turkey.</strong>
+**Machine learning:** scikit-learn · TensorFlow / Keras · imbalanced-learn · Optuna
 
-[![Linkedin: VPA](https://img.shields.io/badge/linkedin-%230077B5.svg?&style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/orhan-efendi-4b362918a/) 
-
-### ✨ Python Libraries
-
-<a href="https://github.com/OrhanEfendi/" target="_blank"> <img src="https://img.shields.io/badge/-Numpy-informational?style=for-the-badge&logo=numpy&logoColor=white" alt="Numpy" /> </a>
-<a href="https://github.com/OrhanEfendi/" target="_blank"> <img src="https://img.shields.io/badge/-Pandas-2c1957?style=for-the-badge&logo=pandas&logoColor=white" alt="Pandas" /> </a>
-<a href="https://github.com/OrhanEfendi/" target="_blank"> <img src="https://img.shields.io/badge/-Matplotlib-3286ae?style=for-the-badge&logo=matplotlib&logoColor=white" alt="Matplotlib" /> </a>
-<a href="#" target="_blank"> <img src="https://img.shields.io/badge/-plotly-1c3c5f?style=for-the-badge&logo=plotly&logoColor=white" alt="Plotly" /> </a>
-<a href="https://github.com/OrhanEfendi/" target="_blank"> <img src="https://img.shields.io/badge/-seaborn-324b81?style=for-the-badge&logo=seaborn&logoColor=white" alt="Seaborn" /> </a>
-<a href="#" target="_blank"> <img src="https://img.shields.io/badge/-scipy-6b95f5?style=for-the-badge&logo=scipy&logoColor=1c3c5f" alt="SciPy" /> </a>
-<a href="#" target="_blank"> <img src="https://img.shields.io/badge/-scikitlearn-fcab5a?style=for-the-badge&logo=scikitlearn&logoColor=1c3c5f" alt="Scikit-Learn" /> </a>
-
-### 🖥️ Languages
-
-<a href="#" target="_blank"> <img src="https://img.shields.io/badge/-python-1c3c5f?style=for-the-badge&logo=python&logoColor=white" alt="Python"/> </a>
-<a href="#" target="_blank"> <img src="https://img.shields.io/badge/-R-2e8e99?style=for-the-badge&logo=R&logoColor=white" alt="R"/> </a>
-<a href="#" target="_blank"> <img src="https://img.shields.io/badge/C-00599C?style=for-the-badge&logo=c&logoColor=white" alt="C"/> </a>
-
-
-🤖 Artificial Intelligence
-
-<a href="#" target="_blank"> <img src="https://img.shields.io/badge/TensorFlow-FF6F00?style=for-the-badge&logo=tensorflow&logoColor=white" alt="Tensorflow"/> </a>
-
-
-<br>
-
-
-
-<!--
-<p align="center"><img src="https://activity-graph.herokuapp.com/graph?username=OrhanEfendi&theme=react-dark" alt="orhanefendi github activity graph" /></p> -->
-
-<img align="left" src="https://visitor-badge.laobi.icu/badge?page_id=OrhanEfendi.OrhanEfendi" />
+**Data and visualization:** NumPy · Pandas · SciPy · Matplotlib · Seaborn · Plotly
